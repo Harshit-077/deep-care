@@ -8,3 +8,6 @@ logs/
 # Hyperparameter tuning artifacts
 tuner/
 .venv/
+.agents/
+.claude/
+.idea/
